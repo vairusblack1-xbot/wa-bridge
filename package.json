@@ -1,0 +1,15 @@
+{
+  "name": "vairus-bridge",
+  "version": "1.0.0",
+  "description": "VAIRUS WhatsApp Bridge API",
+  "main": "bridge.js",
+  "scripts": {
+    "start": "node bridge.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "@whiskeysockets/baileys": "^6.7.0"
+  },
+  "author": "XVAIRUS",
+  "license": "MIT"
+}
